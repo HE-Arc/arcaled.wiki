@@ -6,7 +6,7 @@ Sebastien Chappuis Sebastien.Chappuis1@he-arc.ch
 
 Lucas Perrin Lucas.Perrin1@he-arc.ch
 
-* [Spécification](Specification)
+* [Spécifications](Spécifications)
 * [Maquettes]()
 
 
