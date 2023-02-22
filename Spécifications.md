@@ -7,8 +7,8 @@
 | Titre        | ArcAled|
 | ------------- |:-------------:|
 | Version      | 1.0 |
-| Superviseurs      | Grunenwald David David.Grunenwald@he-arc.ch Wohlfahrt Alexander Alexander.Wohlfahrt@he-arc.ch |
-| Étudiants |  Rui Marco Loureiro Rui.Loureiro@he-arc.ch, Sebastien Chappuis Sebastien.Chappuis1@he-arc.ch Lucas Perrin Lucas.Perrin1@he-arc.ch |
+| Superviseurs      | Grunenwald David David.Grunenwald@he-arc.ch<br>Wohlfahrt Alexander Alexander.Wohlfahrt@he-arc.ch |
+| Étudiants |  Rui Marco Loureiro Rui.Loureiro@he-arc.ch<br>Sebastien Chappuis Sebastien.Chappuis1@he-arc.ch<br>Lucas Perrin Lucas.Perrin1@he-arc.ch |
 | Date de début | 22.02.2023 |
 | Date de remise (intermédiaire)| 08.03.2023 |
 | Date de remise | 03.05.2023 |
