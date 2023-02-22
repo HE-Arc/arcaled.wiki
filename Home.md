@@ -8,5 +8,6 @@ Lucas Perrin Lucas.Perrin1@he-arc.ch
 
 * [Spécifications](Spécifications)
 * [Maquettes]()
+* [Diagramme de classes](Diagramme-de-classes)
 
 
