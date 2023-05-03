@@ -10,7 +10,7 @@ Lucas Perrin Lucas.Perrin1@he-arc.ch
 * [Maquettes](Maquettes)
 * [Diagramme de classes](Diagramme-de-classes)
 * [Documentation_utilisateur.pdf](https://github.com/HE-Arc/arcaled/files/11373204/Documentation_utilisateur.pdf)
-* [Documentation développeur](Documentation développeur)
+* [Documentation développeur](https://github.com/HE-Arc/arcaled/wiki/Documentation-d%C3%A9veloppeur)
 
 
 
